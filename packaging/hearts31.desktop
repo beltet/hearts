@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Hearts 3.1
+GenericName=Card Game
+Comment=A Hearts card game in the style of Microsoft Hearts from Windows 3.1
+Exec=hearts31
+Icon=hearts31
+Terminal=false
+Categories=Game;CardGame;
+Keywords=hearts;cards;card game;tricks;pass;
+StartupNotify=true
